@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: @fundo; color: @texto; font: 16px/1.5 system-ui, sans-serif; }
+main { width: min(720px, 100% - 2 * @espaco); margin: 48px auto; }
+header { margin-bottom: 2 * @espaco; }
+h1 { color: #cores[principal]; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px,1fr)); gap: @espaco; }
+.card { background: #cores[superficie]; border-radius: @raio; padding: @espaco; border: 1px solid #cores[destaque]; }
+.card h2 { font-size: 1.15rem; color: #cores[principal]; }

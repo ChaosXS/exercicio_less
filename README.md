@@ -6,6 +6,9 @@ Estudo de organização de estilos com variáveis, mapas e importações LESS. O
 
 ## Como executar ou explorar
 
-O arquivo HTML está vazio nesta versão; consulte os fontes para estudar a estrutura. Com LESS instalado, a compilação de referência é `lessc less/main.less css/style.css`.
+Abra index.html para visualizar a demonstração de variáveis, mapas e importações; consulte os fontes para estudar a estrutura. Com LESS instalado, a compilação de referência é `lessc less/main.less css/style.css`.
 
-Projeto de estudo. A execução não foi validada nesta revisão.
+Projeto de estudo. A compilação LESS e a abertura local foram verificadas.
+
+## Revisão local — 22/12/2026
+Compilação LESS gera CSS não vazio; interface de demonstração aberta no Chromium.
